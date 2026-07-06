@@ -16,7 +16,7 @@ export const Route = createFileRoute("/analyzer")({
 // Configure your FastAPI base URL here (or via VITE_API_URL).
 const API_URL =
   (import.meta as { env?: { VITE_API_URL?: string } }).env?.VITE_API_URL ||
-  "http://127.0.0.1:8000";
+  "https://ai-cyber-threat-analyzer.onrender.com";
 
 type PredictionResult = {
   attack: string;
