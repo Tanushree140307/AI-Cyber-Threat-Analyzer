@@ -15,8 +15,8 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-model = joblib.load("model/soc_model.pkl")
-encoder = joblib.load("model/label_encoder.pkl")
+model = joblib.load("backend/model/soc_model.pkl")
+encoder = joblib.load("backend/model/label_encoder.pkl")
 
 class ThreatData(BaseModel):
     packet_length_variance: float
